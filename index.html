@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Currency Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Currency Converter</h1>
+</header>
+
+<main>
+
+<section class="converter">
+
+<input type="number" id="amount" placeholder="Enter amount">
+
+<div class="currency-select">
+
+<select id="fromCurrency">
+<option value="USD">USD</option>
+<option value="EUR">EUR</option>
+<option value="KZT">KZT</option>
+<option value="RUB">RUB</option>
+</select>
+
+<span>→</span>
+
+<select id="toCurrency">
+<option value="KZT">KZT</option>
+<option value="USD">USD</option>
+<option value="EUR">EUR</option>
+<option value="RUB">RUB</option>
+</select>
+
+</div>
+
+<button id="convertBtn">Convert</button>
+
+<p id="result"></p>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
